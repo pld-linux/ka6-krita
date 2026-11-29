@@ -9,13 +9,12 @@
 Summary:	A digital painting application
 Summary(pl.UTF-8):	Aplikacja do rysunków cyfrowych
 Name:		ka6-krita
-Version:	6.0.4.1
-Release:	2
+Version:	6.0.5
+Release:	1
 License:	GPL v3+
 Group:		X11/Applications/Graphics
 Source0:	https://download.kde.org/%{_state}/krita/%{version}/%{orgname}-%{version}.tar.xz
-# Source0-md5:	534060cf349f2fc906355cbbb6bf9c47
-Patch0:		abi.patch
+# Source0-md5:	a824ef8ef367a1037c0e87d32025c8b2
 URL:		https://www.krita.org/
 BuildRequires:	OpenColorIO-devel >= 1.1.1
 BuildRequires:	OpenEXR-devel
@@ -143,7 +142,6 @@ Dane dla aplikacji Krita.
 
 %prep
 %setup -q -n %{orgname}-%{version}
-%patch -P0 -p1
 
 %build
 %cmake -B build \
